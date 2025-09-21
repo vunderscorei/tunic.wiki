@@ -21,11 +21,12 @@ The first result should be a plugin called "ImportExportTools NG". Install it wi
 # IMPORTING A NEWSGROUP
 
 Now that Thunderbird is set up, its time to download some newsgroups. Put Thunderbird aside for a moment, and open the TUNIC application. Fill out the "Newsgroup Name" field with the newsgroup you wish to download.
+
 <img width="712" height="340" alt="tunic home" src="https://github.com/user-attachments/assets/7a273bab-f3ea-4422-8096-e61d9c38050d" />
 
-If you're unsure if your chosen newsgroup has been archived, press the "Verify" button to double che
+If you're unsure if your chosen newsgroup has been archived, press the "Verify" button to double check and get a file size.
+
 <img width="712" height="340" alt="tunic verified" src="https://github.com/user-attachments/assets/6d784bf1-3edd-49c9-a137-4667b8b7b5a0" />
-ck and get a file size.
 
 Next, click browse to select an output file. It should be in the MBOX format.
 <img width="712" height="340" alt="tunic with file" src="https://github.com/user-attachments/assets/b1debadd-9f6e-4103-92c2-380d3b2ca5c7" />
