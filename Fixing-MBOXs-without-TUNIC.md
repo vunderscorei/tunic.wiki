@@ -7,7 +7,7 @@ TUNIC essentially boils down to two parts: downloading an MBOX file from the Int
 
 - Download the MBOX with `curl -L {URL} -o "{NEWSGROUP}.mbox"`
 
-- Run `echo "{INPUT_MBOX}" | sed -r 's~^Date: ([0-9]{4})/([0-9]{2})/([0-9]{2})$~Date: \2-\3-\1~g' > "{OUTPUT_MBOX}"`, where {INPUT_MBOX} is the file you downloaded, and {OUTPUT_MBOX} is the desired output path to fix the dates in the MBOX.
+- Run `cat "{INPUT_MBOX}" | sed -r 's~^Date: ([0-9]{4})/([0-9]{2})/([0-9]{2})$~Date: \2-\3-\1~g' > "{OUTPUT_MBOX}"`, where {INPUT_MBOX} is the file you downloaded, and {OUTPUT_MBOX} is the desired output path to fix the dates in the MBOX.
 
 - You should now have a fixed MBOX file ready to be imported into Thunderbird!
 
